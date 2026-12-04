@@ -1,42 +1,42 @@
 {
   "COHR": {
-    "above_all": true,
-    "checked_at": "2026-12-04 08:46 UTC",
-    "price": 270.04,
-    "sma10": 227.337,
-    "sma20": 219.383,
-    "sma5": 252.594
+    "above_all": false,
+    "checked_at": "2026-12-04 21:23 UTC",
+    "price": 244.3,
+    "sma10": 230.273,
+    "sma20": 223.11,
+    "sma5": 256.696
   },
   "LITE": {
-    "above_all": true,
-    "checked_at": "2026-12-04 08:46 UTC",
-    "price": 612.64,
-    "sma10": 534.945,
-    "sma20": 555.292,
-    "sma5": 569.136
+    "above_all": false,
+    "checked_at": "2026-12-04 21:23 UTC",
+    "price": 577.87,
+    "sma10": 539.217,
+    "sma20": 558.7005,
+    "sma5": 581.784
   },
   "MU": {
     "above_all": true,
-    "checked_at": "2026-12-04 08:46 UTC",
-    "price": 761.1,
-    "sma10": 677.329,
-    "sma20": 705.135,
-    "sma5": 709.92
+    "checked_at": "2026-12-04 21:23 UTC",
+    "price": 727.08,
+    "sma10": 680.993,
+    "sma20": 708.6695,
+    "sma5": 725.946
   },
   "SNDK": {
-    "above_all": false,
-    "checked_at": "2026-12-04 08:46 UTC",
-    "price": 101.12,
-    "sma10": 106.4931,
-    "sma20": 126.5565,
-    "sma5": 100.5685
+    "above_all": true,
+    "checked_at": "2026-12-04 21:23 UTC",
+    "price": 102.46,
+    "sma10": 88.122,
+    "sma20": 97.3076,
+    "sma5": 95.47
   },
   "SOXL": {
-    "above_all": true,
-    "checked_at": "2026-12-04 08:46 UTC",
-    "price": 47.62,
-    "sma10": 39.557,
-    "sma20": 46.582,
-    "sma5": 42.312
+    "above_all": false,
+    "checked_at": "2026-12-04 21:23 UTC",
+    "price": 38.2,
+    "sma10": 38.847,
+    "sma20": 46.4485,
+    "sma5": 42.638
   }
 }
